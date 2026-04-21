@@ -1,0 +1,10 @@
+app/admin/(dashboard)/
+├── page.tsx (Dashboard)
+├── orders/
+│   ├── page.tsx (Orders List)
+│   └── [id]/
+│       └── page.tsx (Order Details)
+├── kitchen/
+│   └── page.tsx (Kitchen View)
+└── settings/
+    └── page.tsx (Settings Page)
